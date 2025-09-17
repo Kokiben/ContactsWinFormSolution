@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49F83898-D7F5-46D1-94F4-D29ADA9260D9}|ContactsPresentationLayer.csproj|C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\frmlistcontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49F83898-D7F5-46D1-94F4-D29ADA9260D9}|ContactsPresentationLayer.csproj|solutionrelative:frmlistcontacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F83898-D7F5-46D1-94F4-D29ADA9260D9}|ContactsPresentationLayer.csproj|C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\frmaddeditcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49F83898-D7F5-46D1-94F4-D29ADA9260D9}|ContactsPresentationLayer.csproj|solutionrelative:frmaddeditcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F83898-D7F5-46D1-94F4-D29ADA9260D9}|ContactsPresentationLayer.csproj|C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmListContacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F83898-D7F5-46D1-94F4-D29ADA9260D9}|ContactsPresentationLayer.csproj|solutionrelative:FrmListContacts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F83898-D7F5-46D1-94F4-D29ADA9260D9}|ContactsPresentationLayer.csproj|C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmAddEditContact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F83898-D7F5-46D1-94F4-D29ADA9260D9}|ContactsPresentationLayer.csproj|solutionrelative:FrmAddEditContact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 282,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmAddEditContact.cs",
+              "DocumentMoniker": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmAddEditContact.cs",
+              "RelativeDocumentMoniker": "FrmAddEditContact.cs",
+              "ToolTip": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmAddEditContact.cs",
+              "RelativeToolTip": "FrmAddEditContact.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAUwJwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T22:48:22.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmListContacts.cs",
+              "DocumentMoniker": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmListContacts.cs",
+              "RelativeDocumentMoniker": "FrmListContacts.cs",
+              "ToolTip": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmListContacts.cs",
+              "RelativeToolTip": "FrmListContacts.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAIA8wDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:48:13.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmAddEditContact.cs [Design]",
+              "DocumentMoniker": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmAddEditContact.cs",
+              "RelativeDocumentMoniker": "FrmAddEditContact.cs",
+              "ToolTip": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmAddEditContact.cs [Design]",
+              "RelativeToolTip": "FrmAddEditContact.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:39:48.921Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmListContacts.cs [Design]",
+              "DocumentMoniker": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmListContacts.cs",
+              "RelativeDocumentMoniker": "FrmListContacts.cs",
+              "ToolTip": "C:\\ContactsWinFormSolution\\ContactsPresentationLayer\\FrmListContacts.cs [Design]",
+              "RelativeToolTip": "FrmListContacts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:30:27.406Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 346,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
